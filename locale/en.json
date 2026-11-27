@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CanvasMind",
+    "description": "Project canvas, free whiteboard and component studio in one plugin. Data stays on this machine; no database or config file; the AI uses DeepSeek Harness's default model."
+  }
+}

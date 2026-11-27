@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CanvasMind 画布",
+    "description": "项目画布、自由白板与组件工坊三合一：数据保存在本机，不需要数据库和配置文件，AI 直接使用 DeepSeek Harness 的默认模型。"
+  }
+}
