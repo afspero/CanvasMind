@@ -32,7 +32,6 @@
     "ops.js",
     "ai.js",
     "tools.js",
-    "build.mjs",
     "dist",
     "assets",
     "cordis.patch.yml",
@@ -40,12 +39,19 @@
     "icon.svg",
     "LICENSE",
     "THIRD_PARTY_NOTICES.md",
-    "README.md"
+    "CHANGELOG.md",
+    "README.md",
+    "docs/screenshots/*.png"
   ],
   "scripts": {
     "build": "node build.mjs",
     "prepare": "node build.mjs",
+    "prepublishOnly": "node build.mjs",
     "smoke": "node smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1-rc.5 <0.3.0"
   },
   "devDependencies": {
     "@excalidraw/excalidraw": "^0.18.1",

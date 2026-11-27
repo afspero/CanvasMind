@@ -8,7 +8,7 @@
  * 依赖直接复用 canvas_agent 前端工程里已装好的 node_modules（不需要再 npm install）。
  * 可用 CANVAS_AGENT_DEPS 指向别的 package.json 来换一套依赖。
  */
-import { cp, mkdir, readFile, rm, stat, writeFile } from 'node:fs/promises'
+import { cp, mkdir, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises'
 import { createRequire } from 'node:module'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -85,6 +85,16 @@ async function main() {
     } catch {
       console.warn(`[build] 跳过不存在的 Excalidraw 资源：${name}`)
     }
+  }
+
+  // 白板固定用中文界面，只需要中英文语言包，其余别打进包里（省 1MB+）。
+  try {
+    const localesDir = join(target, 'locales')
+    for (const file of await readdir(localesDir)) {
+      if (!/^(zh-CN|en)(-|\.js)/.test(file)) await rm(join(localesDir, file), { force: true })
+    }
+  } catch {
+    /* 没有 locales 目录就跳过。 */
   }
 
   const template = await readFile(join(ROOT, 'src', 'client.js'), 'utf8')

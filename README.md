@@ -13,23 +13,34 @@ DeepSeek Harness 的整页画布插件：**项目画布 + 自由白板 + 组件�
 
 **项目画布** —— 23 种组件、拖拽连线、八向缩放，右侧属性面板与画布助手
 
-![项目画布](docs/screenshots/canvas.png)
+![项目画布](https://raw.githubusercontent.com/afspero/CanvasMind/main/docs/screenshots/canvas.png)
 
 **自由白板** —— 真的 Excalidraw，场景存在本机
 
-![自由白板](docs/screenshots/whiteboard.png)
+![自由白板](https://raw.githubusercontent.com/afspero/CanvasMind/main/docs/screenshots/whiteboard.png)
 
 **组件工坊** —— 网格排版、AI 生成、保存成组件后可直接放进画布
 
-![组件工坊](docs/screenshots/workshop.png)
+![组件工坊](https://raw.githubusercontent.com/afspero/CanvasMind/main/docs/screenshots/workshop.png)
 
 ## 安装
 
-前置：DeepSeek Harness（Web 端），Node.js ≥ 20。
+前置：DeepSeek Harness（Web 端）。
+
+### 从 npm 安装（推荐）
 
 ```powershell
-git clone <仓库地址> dsh-canvasmind
-cd dsh-canvasmind
+dsh plugin --profile web add dsh-canvasmind
+```
+
+装完重启 `dsh web`（或刷新已打开的页面），侧边栏出现 **CanvasMind 画布**。
+桌面版把 `--profile web` 换成你的 profile 名，例如 `--profile desktop`。
+
+### 从源码安装
+
+```powershell
+git clone https://github.com/afspero/CanvasMind.git
+cd CanvasMind
 npm install          # 只装构建用的 devDependencies
 node build.mjs       # 生成 assets/app、assets/excalidraw、dist/client.js
 ```
@@ -41,7 +52,9 @@ node build.mjs       # 生成 assets/app、assets/excalidraw、dist/client.js
 
 安装后侧边栏出现 **CanvasMind 画布**，刷新一次 Web 页面即可。
 
-> 插件包含前端构建产物（`assets/`、`dist/`），这两个目录不进 Git，但安装时需要存在，所以务必先 `node build.mjs`。
+> 仓库里不提交前端构建产物（`assets/`、`dist/`），源码安装时务必先 `node build.mjs`；
+> npm 包已包含构建产物，无需自己构建。
+
 
 ## 数据
 
