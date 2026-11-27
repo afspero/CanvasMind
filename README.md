@@ -1,5 +1,9 @@
 # CanvasMind
 
+[![npm](https://img.shields.io/npm/v/dsh-canvasmind?color=blue)](https://www.npmjs.com/package/dsh-canvasmind)
+[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![dsh-plugin](https://img.shields.io/badge/topic-dsh--plugin-blueviolet)](https://github.com/topics/dsh-plugin)
+
 DeepSeek Harness 的整页画布插件：**项目画布 + 自由白板 + 组件工坊**。
 
 - **不连数据库**：没有 MySQL / Redis / Python 后端，数据就是本机一个 JSON 文件；
