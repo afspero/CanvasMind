@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.4.1
+
+- 修复首次发布被 npm 转为「待审核 staged 版本」导致 2.4.0 无法覆盖的问题，改用 2.4.1 发布；
+- 内容与 2.4.0 完全一致（含 npm 包内的 `assets/`、`dist/` 构建产物）；
+- 仓库补齐 `package-lock.json`，`npm install` 结果可复现。
+
 ## 2.4.0
 
 - 改名为 **CanvasMind**：包名 `dsh-canvasmind`、HTTP 前缀 `/canvasmind`、数据目录 `$DSH_HOME/canvasmind`；
