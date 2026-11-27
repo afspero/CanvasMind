@@ -1,5 +1,7 @@
 # 依赖
 node_modules/
+.npm-cache/
+*.tgz
 
 # 构建产物：由 node build.mjs 生成，不进仓库
 assets/
