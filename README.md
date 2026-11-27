@@ -9,6 +9,20 @@ DeepSeek Harness 的整页画布插件：**项目画布 + 自由白板 + 组件�
 
 以 MIT 许可证开源，见 `LICENSE`；第三方依赖与字体说明见 `THIRD_PARTY_NOTICES.md`。
 
+## 截图
+
+**项目画布** —— 23 种组件、拖拽连线、八向缩放，右侧属性面板与画布助手
+
+![项目画布](docs/screenshots/canvas.png)
+
+**自由白板** —— 真的 Excalidraw，场景存在本机
+
+![自由白板](docs/screenshots/whiteboard.png)
+
+**组件工坊** —— 网格排版、AI 生成、保存成组件后可直接放进画布
+
+![组件工坊](docs/screenshots/workshop.png)
+
 ## 安装
 
 前置：DeepSeek Harness（Web 端），Node.js ≥ 20。
