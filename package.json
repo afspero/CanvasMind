@@ -4,6 +4,22 @@
   "description": "CanvasMind — DeepSeek Harness 画布插件：项目画布（23 种组件）、自由白板、组件工坊。数据存本机，AI 复用 Harness 默认模型。",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afspero/CanvasMind.git"
+  },
+  "homepage": "https://github.com/afspero/CanvasMind#readme",
+  "bugs": {
+    "url": "https://github.com/afspero/CanvasMind/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "canvas",
+    "whiteboard",
+    "excalidraw",
+    "canvasmind"
+  ],
   "exports": {
     ".": "./index.js",
     "./client": "./dist/client.js",
